@@ -1,5 +1,17 @@
 # Groww Review Intelligence & Weekly Product Pulse
 
+## 🚀 Live Prototype
+
+**[Open Groww Review Intelligence — Product Pulse Studio](https://groww-review-intelligence-product-pulse-studio.ai.studio/)**
+
+Explore the interactive prototype featuring:
+- Review Intelligence Dashboard
+- Weekly Product Pulse
+- Customer Fee Explainer
+- Human-in-the-loop Approval Workflow
+
+> Note: The published AI Studio prototype demonstrates the workflow through a simulation. The separately implemented Make + Claude MCP workflows and their execution evidence are documented below.
+
 ## 1. Project Overview
 
 This project explores how customer reviews of Groww can be converted into structured product insights and customer-facing communication.
@@ -135,7 +147,7 @@ The approval input is a workflow gate, not a standalone security or identity-ver
 |---|---|
 | Review dataset | [groww_reviews_final.csv](groww_reviews_final.csv) |
 | Weekly Product Pulse | [weekly-product-pulse.pdf.pdf](weekly-product-pulse.pdf.pdf) |
-| Fee Explainer | [Groww — Fee Explainer.pdf](<Groww — Fee Explainer.pdf>) |
+| Fee Explainer | [Groww — Fee Explainer.pdf](<Groww — Fee Explainer.pdf>) | |
 | Workflow and execution evidence | [Evidence folder](evidence/) |
 
 ### Project Evidence
