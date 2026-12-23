@@ -1,0 +1,136 @@
+# Groww Review Intelligence & Weekly Product Pulse
+
+## 1. Project Overview
+
+This project explores how customer reviews of Groww can be converted into structured product insights and customer-facing communication.
+
+The workflow takes public Google Play reviews as its input and supports:
+- Identifying recurring customer feedback themes.
+- Highlighting important product issues and fee-related confusion.
+- Preparing a weekly Product Pulse for internal stakeholders.
+- Creating a reusable customer support clarification about trading charges.
+- Using MCP-connected tools to append approved updates to Google Docs and create Gmail drafts.
+
+## 2. Problem Statement
+
+Customer reviews contain valuable feedback, but manually reading and organising large volumes of unstructured feedback is time-consuming.
+
+The goal is to make this feedback more actionable by turning it into concise product insights and consistent communication, while keeping human approval in control of external actions.
+
+## 3. Data and Analysis
+
+**Source:** Public Google Play reviews for the Groww application.
+
+**Collection details:**
+- App ID: `com.nextbillion.groww`
+- Country: India
+- Language: English
+- Review period: 28 September – 20 December 2026
+- Total reviews collected: 10,269
+
+The dataset contains review IDs, dates, ratings, review text, country, language and source URLs.
+
+### Identified themes
+
+| Theme | Keyword-matched candidate reviews |
+|---|---:|
+| App reliability and order execution | 282 |
+| Portfolio, dashboard and usability | 276 |
+| Brokerage, fees and charges | 203 |
+| Customer support and issue resolution | 191 |
+| Payments, withdrawals and fund access | 83 |
+
+**Methodology note:** Theme counts are overlapping keyword-matched candidate reviews. They are directional signals, not verified unique complaints or statistically representative estimates.
+
+## 4. Tools and Technology
+
+| Tool | Purpose |
+|---|---|
+| Google Play | Public customer review source |
+| Google Colab | Review collection and analysis |
+| Google Sheets | Dataset inspection and organisation |
+| Make.com | Workflow automation |
+| Claude | AI interaction with MCP tools |
+| MCP Toolbox | Connecting Claude to Make scenarios |
+| Google Docs | Weekly Product Pulse storage |
+| Gmail | Customer communication draft creation |
+
+## 5. Workflow Architecture
+
+1. Collect public Groww reviews.
+2. Clean and organise the review dataset.
+3. Identify recurring feedback themes and fee-related issues.
+4. Prepare the Weekly Product Pulse and customer support clarification.
+5. Invoke the relevant MCP action through Claude.
+6. Check the approval input in Make.
+7. If approval is false, return `SKIPPED — Approval not confirmed`.
+8. If approval is true, append the approved update to Google Docs or create a Gmail draft.
+
+### MCP actions
+
+**Action 1: Weekly Product Pulse and Google Docs**
+
+- Receives the pulse, themes, fee issue, explanation bullets and source links.
+- Requires `approval_confirmed`.
+- Appends the approved record to Google Docs.
+
+**Action 2: Create Weekly Pulse Email Draft**
+
+- Receives the weekly pulse and customer support snippet.
+- Requires `approval_confirmed`.
+- Creates a Gmail draft using the configured recipient and subject.
+- Does not send the email.
+
+## 6. Fee Transparency Opportunity
+
+Review feedback indicates that some users want clearer visibility into brokerage, taxes, transaction charges and total deductions.
+
+The project translates this feedback into a neutral customer-facing fee explanation using Groww's official pricing and help documentation.
+
+This is an opportunity identified from user feedback, not an independently verified claim that Groww fails to disclose charges.
+
+## 7. Key Deliverables
+
+- Groww public reviews dataset (CSV).
+- Weekly Product Pulse (Google Doc).
+- Fee Explainer (Google Doc).
+- Customer support clarification (Gmail draft).
+- Make.com MCP automation scenarios.
+- Claude MCP integration.
+- Approval-gated workflow.
+
+## 8. Safety and Human Approval
+
+Both MCP actions use an explicit approval input.
+
+Testing confirmed:
+- Approval false: action skipped.
+- Approval true: Google Docs append succeeded.
+- Approval true: Gmail draft creation succeeded.
+
+Gmail drafts are not automatically sent. Human review is required before sending.
+
+The approval input is a workflow gate, not a standalone security or identity-verification mechanism.
+
+## 9. Limitations
+
+- Google Play reviews represent a public review sample, not all Groww customers.
+- Keyword-based theme counts may overlap and require human interpretation.
+- User-reported issues are not independently verified product defects.
+- Fee information may change; official pricing pages should be checked before reuse.
+- The workflow prepares insights and communication; it does not independently make product decisions.
+
+## 10. Official Sources
+
+1. [Groww on Google Play](https://play.google.com/store/apps/details?id=com.nextbillion.groww)
+2. [Groww Pricing](https://groww.in/pricing)
+3. [Groww Brokerage Help](https://groww.in/help/stocks%2C-f%26o-%26ipo/searchable/how-much-is-the-brokerage)
+4. [Where can I see the fees I've been charged?](https://groww.in/help/payments/payments-charges/where-can-i-see-the-fees-i-ve-been-charged--43)
+5. [Groww Brokerage Calculator](https://groww.in/calculators/brokerage-calculator)
+6. [Groww Contract Note Help](https://groww.in/help/my-account/ma-others/where-can-i-get-the-contract-note)
+
+---
+
+**Project:** NextLeap Product Management Fellowship — Milestone 5  
+**Product:** Groww  
+**Focus:** Review Intelligence, Product Communication and MCP Automation
