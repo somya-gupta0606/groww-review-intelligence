@@ -93,9 +93,25 @@ The dataset contains review IDs, dates, ratings, review text, country, language 
 - Creates a Gmail draft using the configured recipient and subject.
 - Does not send the email.
 
+### How to Run the Project
+
+**A. Explore the prototype**
+1. Open the [Live Prototype](https://groww-review-intelligence-product-pulse-studio.ai.studio/).
+2. Navigate through Review Intelligence, Weekly Product Pulse and Fee Explainer.
+3. Test the simulated approval and rejection flows.
+
+**B. Run the actual MCP workflows**
+1. Connect Claude to the `Groww Product Pulse MCP` connector using the configured OAuth connection.
+2. Invoke `t18440_groww_weekly_product_pulse_mcp_actions` to append an approved Product Pulse to Google Docs.
+3. Invoke `t18441_groww_create_weekly_pulse_email_draft` to create a Gmail draft.
+4. Review the content and set `approval_confirmed` to true only when ready to approve.
+5. If approval is false, the Make filter prevents the corresponding action from proceeding.
+
+**Note:** The actual MCP workflows require the configured Claude connector and Make scenarios. The public prototype can be explored independently.
+
 ## 6. Fee Transparency Opportunity
 
-Review feedback indicates that some users want clearer visibility into brokerage, taxes, transaction charges and total deductions.
+Review feedback indicates recurring confusion about the total charges applicable to a trade, particularly brokerage and associated transaction charges, before an order is placed. Users also want clearer visibility into taxes and total deductions.
 
 The project translates this feedback into a neutral customer-facing fee explanation using Groww's official pricing and help documentation.
 
