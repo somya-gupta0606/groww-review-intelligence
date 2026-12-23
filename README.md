@@ -129,6 +129,22 @@ The approval input is a workflow gate, not a standalone security or identity-ver
 5. [Groww Brokerage Calculator](https://groww.in/calculators/brokerage-calculator)
 6. [Groww Contract Note Help](https://groww.in/help/my-account/ma-others/where-can-i-get-the-contract-note)
 
+## 11. Project Deliverables
+
+| Deliverable | File |
+|---|---|
+| Review dataset | [groww_reviews_final.csv](groww_reviews_final.csv) |
+| Weekly Product Pulse | [weekly-product-pulse.pdf](weekly-product-pulse.pdf) |
+| Fee Explainer | [Groww — Fee Explainer.pdf](<Groww — Fee Explainer.pdf>) |
+| Workflow and execution evidence | [Evidence folder](evidence/) |
+
+### Project Evidence
+
+The evidence folder contains screenshots of:
+- Gmail draft creation.
+- Claude MCP tool invocations and successful execution results.
+- Make.com automation scenarios.
+- Approval rejection test (`approval_confirmed = false`).
 ---
 
 **Project:** NextLeap Product Management Fellowship — Milestone 5  
