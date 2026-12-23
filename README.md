@@ -147,7 +147,7 @@ The approval input is a workflow gate, not a standalone security or identity-ver
 |---|---|
 | Review dataset | [groww_reviews_final.csv](groww_reviews_final.csv) |
 | Weekly Product Pulse | [weekly-product-pulse.pdf.pdf](weekly-product-pulse.pdf.pdf) |
-| Fee Explainer | [Groww — Fee Explainer.pdf](<Groww — Fee Explainer.pdf>) | |
+| Fee Explainer | [Groww — Fee Explainer.pdf](<Groww — Fee Explainer.pdf>) |
 | Workflow and execution evidence | [Evidence folder](evidence/) |
 
 ### Project Evidence
